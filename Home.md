@@ -1,6 +1,6 @@
 Welcome to the CookingBuddy wiki!
 
-#Background Environment
+# Background Environment
 Simple Solutions Inc. is a company that analyzes current applications used to solve everyday problems and aims at providing easier-to-use alternatives. They have approached our team with a proposal to create an inclusive, easy-to-use interface for a cooking application called “Cooking Buddy” that they have tasked our team with developing.
 ## Client
 Our team took interest in this offer, upon which we conducted background research on how people feel about cooking. We found that it is common among young adults - especially university students - to choose the simplicity of ordering takeout, instead of creating a sophisticated home-cooked meal. Some may do it for its convenience, while others are simply too intimidated to try, which comes at the expense of the economical, nutritional and spiritual benefits often attributed to cooking. Unclear instructions, unfamiliar cooking techniques, and a lack of supporting features are just some of the many problems that users have encountered when using existing resources online. Learning how to cook is important, but having a resource available that is more inclusive and user-friendly is equally, if not more important.
