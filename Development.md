@@ -20,9 +20,24 @@ This project consists of four branches to aid in the development process as well
 - **Main:** This branch will merge in commits off of the release branch after a short period of beta testing.
 
 # Commit Strategy
-Contributors to this project are expected to follow their own commit strategies on their local machines; however, any pull requests and commits pushed to this repository are expected to follow the format described below:
+Contributors to this project are expected to follow their own commit strategies on their local machines; however, any pull requests and commits pushed to this repository are expected to follow the format described below in all uppercase letters:
+<YOUR INITIALS>_<THE BRANCH TO MERGE WITH>_<THE RELEVANT ISSUE NUMBER>
 # Testing
+Testing suites of our application will cover the four common types of software testing. Since the vertical design process does not focus intensely on the particular functionality of aspects of our system until later in the development life cycle, as well as time constraints, unit tests will only be written on specific cases where errors are expected or developmental issues are occurring.
+
+**White Box Testing**
+Is a thorough analysis of the system to be performed by the developer of said feature to be completed and notes provided in the comments of the issue when marked for review.
+**Smoke Testing**
+Is a surface-level verification of application stability to make sure that an incumbent change did not compromise any part of the application. This should be incorporated as part of the developer's local testing and repeated by the review team.
+
+**Black Box Testing**
+Is an analysis of the given feature by a "blind" tester who has no specific knowledge of the implementation details for a given issue. The tester will read through the given issue and perform the described task. These tests will be conducted by the review team.
+
+**Regression Testing**
+Regression tests will be conducted by the review team for particular problems found in the previous testing models. A test plan will be composed as a new issue, and documentation of specific steps done along with the specific commit tested and perceived errors will be provided in the issue comments.
 
 # Reviews
+The review team will assess pull requests in order to validate no code with breaking changes makes it onto the production branches. They will communicate with the developer to ensure that appropriate testing has been performed and perform their own tests to validate the state of the application. A summary test of the application as a whole will be conducted by the review team prior to each release.
 
 # Releases
+Releases will be approved by the project administrator upon successful review of the application bi-weekly.
